@@ -1,0 +1,14 @@
+{
+  "name": "licensed-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js program that only works with a valid CCLicenses license",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/index.js",
+    "bundle": "esbuild src/index.js --bundle --platform=node --target=node20 --minify --outfile=dist/app.js"
+  },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
